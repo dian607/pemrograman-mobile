@@ -1,0 +1,47 @@
+name: wisata_kita
+description: Aplikasi Wisata Sederhana untuk Tugas Akhir.
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  # Kita buat range versi SDK agar lebih aman dan kompatibel
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Icon bawaan (biarkan saja)
+  cupertino_icons: ^1.0.8
+
+  # --- PAKET TAMBAHAN UNTUK TUGAS AKHIR ---
+  
+  # 1. State Management (Wajib untuk CRUD & logic)
+  provider: ^6.1.1
+
+  # 2. Database Lokal (Untuk simpan data wisata offline)
+  sqflite: ^2.3.2
+  path: ^1.9.0
+
+  # 3. Penyimpanan Setting (Untuk simpan tema Dark/Light mode)
+  shared_preferences: ^2.2.2
+
+  # 4. Koneksi Internet (Untuk simulasi API / ambil gambar)
+  http: ^1.2.0
+  google_fonts: ^6.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Linter untuk mengecek kerapian kode
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Jika nanti kamu mau menambahkan aset gambar lokal (bukan dari internet),
+  # uncomment (hapus tanda pagar) bagian di bawah ini:
+  # assets:
+  #   - assets/images/
